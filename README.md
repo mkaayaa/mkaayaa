@@ -1,16 +1,23 @@
 # Muhammet Ali Kaya
 
-Electrical & Electronics Engineering student interested in embedded systems, PCB design, and computer vision.
+Electrical & Electronics Engineering student interested in embedded systems, PCB design, computer vision and sensor fusion.
 
-I focus on projects that bring hardware and software together, particularly autonomous tracking and embedded vision applications.
+I focus on projects that bring hardware and software together, particularly autonomous tracking, embedded vision and reliable state estimation.
 
 ## Technical Focus
 
 - **Programming:** C, C++, Python, MATLAB
 - **Embedded systems and hardware:** Raspberry Pi, microcontroller architectures, PCB design, KiCad
 - **Computer vision:** YOLOv8, image processing, real-time object detection
+- **State estimation:** Kalman filtering, multi-sensor fusion, fault detection and integrity monitoring
 
 ## Projects
+
+### [Reliable Sensor Fusion](https://github.com/mkaayaa/reliable-sensor-fusion)
+
+**Reliability-aware position/velocity estimation with delayed, conflicting and faulty sensors** (Python, simulation study)
+
+A Kalman-filter fusion system that handles out-of-sequence measurements, isolates faulty sensors, separates clock faults from network congestion, and reports an online protection level with alarms. On held-out Monte-Carlo test seeds it reduces position RMSE by about 72 % versus a fixed-weight baseline while keeping hazardously misleading information at 0 %. Installable package, 141 tests, CI on Linux/Windows/macOS.
 
 ### [Autonomous Antenna Tracking System](https://github.com/mkaayaa/autonomous-antenna-tracking)
 
@@ -28,7 +35,7 @@ My contributions include system architecture, technical specifications, modular 
 
 ## Interests
 
-Embedded systems · Autonomous systems · Computer vision · PCB and hardware design · Defense technologies
+Embedded systems · Autonomous systems · Computer vision · Sensor fusion · PCB and hardware design · Defense technologies
 
 ## Contact
 
